@@ -1,0 +1,32 @@
+*~
+*.o
+*.d
+*.bin
+*.elf
+*.hex
+*.srec
+*.list
+*.map
+*.stylecheck
+generated.*.ld
+.gdb_history
+.DS_Store
+
+# Project files from idea/netbeans/eclipse
+nbproject/
+.idea/
+.project
+
+node_modules/
+
+# clangd
+compile_commands.json
+.cache/
+
+# Built library artifacts
+libopencm3/lib/*.a
+libopencm3/**/*.o
+*.elf
+*.bin
+*.hex
+*.map
